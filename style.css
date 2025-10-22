@@ -1,0 +1,81 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  
+}
+
+.background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.overlay h1 {
+  background: rgba(0,0,0,0.7);
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #FFD700;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  background: rgba(255,255,255,0.8);
+  color: #333;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f1c40f;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .overlay h1 {
+    font-size: 1.4em;
+    padding: 10px 15px;
+  }
+
+  .btn {
+    font-size: 12px;
+    padding: 8px 15px;
+  }
+}
+s
